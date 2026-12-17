@@ -1,0 +1,53 @@
+{
+  "item": {
+    "id": "com.my.fatfish.vela",
+    "restype": "quick_app",
+    "name": "大肥鱼",
+    "description": "网上爆火的大肥鱼最近你的手环了。\n《大肥鱼》是一款小米手环 11 手环宠物养成快应用。一只傲娇爱卖萌的肥美鲸鱼住进你的手环，你每天给它喂食、陪它玩、哄它睡觉",
+    "preview": [
+      "media/01_大肥鱼_预览图_1080x1920.webp",
+      "media/02_点一下就有回应_预览图_1080x1920.webp",
+      "media/03_越养越黏人_预览图_1080x1920.webp"
+    ],
+    "icon": "media/image.webp",
+    "cover": "media/大肥鱼_AstroBox封面_v2_1200x800.png",
+    "author": [
+      {
+        "name": "bandbbs_4563345",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电",
+      "url": "https://ifdian.net/item/70620e00d5ce11f1b5bc52540083324c",
+      "icon": "download-simple"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "76.7.5",
+      "file_name": "downloads/大肥鱼-v76.7.5.rpk",
+      "versionCode": 105
+    },
+    "xmb10nfc": {
+      "version": "76.7.5",
+      "file_name": "downloads/大肥鱼-v76.7.5.rpk",
+      "versionCode": 105
+    },
+    "xmb11": {
+      "version": "76.7.5",
+      "file_name": "downloads/大肥鱼-v76.7.5.rpk",
+      "versionCode": 105
+    },
+    "xmb11nfc": {
+      "version": "76.7.5",
+      "file_name": "downloads/大肥鱼-v76.7.5.rpk",
+      "versionCode": 105
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
